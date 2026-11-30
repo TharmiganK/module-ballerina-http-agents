@@ -357,6 +357,21 @@
       "dropped": 1,
       "report": "reports/2026-W49-run9.md",
       "run_url": "https://github.com/TharmiganK/module-ballerina-http-agents/actions/runs/46388579325"
+    },
+    {
+      "date": "2026-11-30T09:36:33.773128+00:00",
+      "units": [
+        "handoff-defect9-insecure-client-ignores-protocol-ciphers"
+      ],
+      "completed": [
+        "handoff-defect9-insecure-client-ignores-protocol-ciphers"
+      ],
+      "sha": "ad64ade67e37abdff15fba06fd8f40e74dcd269e",
+      "dry_run": false,
+      "filed": 1,
+      "dropped": 0,
+      "report": "reports/2026-W49-handoff-run10.md",
+      "run_url": "https://github.com/TharmiganK/module-ballerina-http-agents/actions/runs/46391064561"
     }
   ],
   "handed_off": [
