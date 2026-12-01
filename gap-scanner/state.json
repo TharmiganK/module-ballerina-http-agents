@@ -14,6 +14,16 @@
       "last_analysed": "2026-11-03T08:11:40.043966+00:00",
       "sha": "ad64ade67e37abdff15fba06fd8f40e74dcd269e",
       "run_url": "https://github.com/TharmiganK/module-ballerina-http-agents/actions/runs/41600769929"
+    },
+    "service-parameter-binding": {
+      "last_analysed": "2026-12-01T18:40:35.378173+00:00",
+      "sha": "ad64ade67e37abdff15fba06fd8f40e74dcd269e",
+      "run_url": "https://github.com/TharmiganK/module-ballerina-http-agents/actions/runs/46716290347"
+    },
+    "service-response": {
+      "last_analysed": "2026-12-01T18:40:35.378173+00:00",
+      "sha": "ad64ade67e37abdff15fba06fd8f40e74dcd269e",
+      "run_url": "https://github.com/TharmiganK/module-ballerina-http-agents/actions/runs/46716290347"
     }
   },
   "runs": [
@@ -114,9 +124,27 @@
       "dropped": 1,
       "report": "reports/2026-W45-run6.md",
       "run_url": "https://github.com/TharmiganK/module-ballerina-http-agents/actions/runs/41600769929"
+    },
+    {
+      "date": "2026-12-01T18:40:35.378173+00:00",
+      "units": [
+        "service-parameter-binding",
+        "service-response"
+      ],
+      "completed": [
+        "service-parameter-binding",
+        "service-response"
+      ],
+      "sha": "ad64ade67e37abdff15fba06fd8f40e74dcd269e",
+      "dry_run": false,
+      "filed": 2,
+      "dropped": 1,
+      "report": "reports/2026-W49-run7.md",
+      "run_url": "https://github.com/TharmiganK/module-ballerina-http-agents/actions/runs/46716290347"
     }
   ],
   "handed_off": [
-    "defect:cb-half-open-stale-trial-decision"
+    "defect:cb-half-open-stale-trial-decision",
+    "defect:default-payload-param-interceptable-service-class"
   ]
 }
