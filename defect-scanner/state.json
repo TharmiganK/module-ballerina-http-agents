@@ -372,6 +372,21 @@
       "dropped": 0,
       "report": "reports/2026-W49-handoff-run10.md",
       "run_url": "https://github.com/TharmiganK/module-ballerina-http-agents/actions/runs/46391064561"
+    },
+    {
+      "date": "2026-12-01T18:44:54.051186+00:00",
+      "units": [
+        "handoff-gap7-default-payload-param-interceptable-serv"
+      ],
+      "completed": [
+        "handoff-gap7-default-payload-param-interceptable-serv"
+      ],
+      "sha": "ad64ade67e37abdff15fba06fd8f40e74dcd269e",
+      "dry_run": false,
+      "filed": 1,
+      "dropped": 0,
+      "report": "reports/2026-W49-handoff-run11.md",
+      "run_url": "https://github.com/TharmiganK/module-ballerina-http-agents/actions/runs/46717445595"
     }
   ],
   "handed_off": [
