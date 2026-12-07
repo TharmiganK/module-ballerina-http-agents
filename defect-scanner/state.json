@@ -1,9 +1,9 @@
 {
   "units": {
     "sse-streaming": {
-      "last_analysed": "2026-11-09T07:30:44.038392+00:00",
+      "last_analysed": "2026-12-07T09:23:34.622745+00:00",
       "sha": "ad64ade67e37abdff15fba06fd8f40e74dcd269e",
-      "run_url": "https://github.com/TharmiganK/module-ballerina-http-agents/actions/runs/42579097542"
+      "run_url": "https://github.com/TharmiganK/module-ballerina-http-agents/actions/runs/47787493641"
     },
     "listener": {
       "last_analysed": "2026-11-16T07:37:14.024868+00:00",
@@ -66,19 +66,19 @@
       "run_url": "https://github.com/TharmiganK/module-ballerina-http-agents/actions/runs/46388579325"
     },
     "http2": {
-      "last_analysed": "2026-11-09T07:30:44.038392+00:00",
+      "last_analysed": "2026-12-07T09:23:34.622745+00:00",
       "sha": "ad64ade67e37abdff15fba06fd8f40e74dcd269e",
-      "run_url": "https://github.com/TharmiganK/module-ballerina-http-agents/actions/runs/42579097542"
+      "run_url": "https://github.com/TharmiganK/module-ballerina-http-agents/actions/runs/47787493641"
     },
     "compiler-plugin": {
-      "last_analysed": "2026-11-09T07:30:44.038392+00:00",
+      "last_analysed": "2026-12-07T09:23:34.622745+00:00",
       "sha": "ad64ade67e37abdff15fba06fd8f40e74dcd269e",
-      "run_url": "https://github.com/TharmiganK/module-ballerina-http-agents/actions/runs/42579097542"
+      "run_url": "https://github.com/TharmiganK/module-ballerina-http-agents/actions/runs/47787493641"
     },
     "logging": {
-      "last_analysed": "2026-11-09T07:30:44.038392+00:00",
+      "last_analysed": "2026-12-07T09:23:34.622745+00:00",
       "sha": "ad64ade67e37abdff15fba06fd8f40e74dcd269e",
-      "run_url": "https://github.com/TharmiganK/module-ballerina-http-agents/actions/runs/42579097542"
+      "run_url": "https://github.com/TharmiganK/module-ballerina-http-agents/actions/runs/47787493641"
     }
   },
   "runs": [
@@ -387,6 +387,27 @@
       "dropped": 0,
       "report": "reports/2026-W49-handoff-run11.md",
       "run_url": "https://github.com/TharmiganK/module-ballerina-http-agents/actions/runs/46717445595"
+    },
+    {
+      "date": "2026-12-07T09:23:34.622745+00:00",
+      "units": [
+        "http2",
+        "sse-streaming",
+        "compiler-plugin",
+        "logging"
+      ],
+      "completed": [
+        "http2",
+        "sse-streaming",
+        "compiler-plugin",
+        "logging"
+      ],
+      "sha": "ad64ade67e37abdff15fba06fd8f40e74dcd269e",
+      "dry_run": false,
+      "filed": 3,
+      "dropped": 4,
+      "report": "reports/2026-W50-run12.md",
+      "run_url": "https://github.com/TharmiganK/module-ballerina-http-agents/actions/runs/47787493641"
     }
   ],
   "handed_off": [
