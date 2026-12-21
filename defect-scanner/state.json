@@ -26,24 +26,24 @@
       "run_url": "https://github.com/TharmiganK/module-ballerina-http-agents/actions/runs/49315902474"
     },
     "client-core": {
-      "last_analysed": "2026-11-23T08:39:35.708211+00:00",
+      "last_analysed": "2026-12-21T06:48:33.012691+00:00",
       "sha": "ad64ade67e37abdff15fba06fd8f40e74dcd269e",
-      "run_url": "https://github.com/TharmiganK/module-ballerina-http-agents/actions/runs/45138376454"
+      "run_url": "https://github.com/TharmiganK/module-ballerina-http-agents/actions/runs/50744353993"
     },
     "client-data-binding": {
-      "last_analysed": "2026-11-23T08:39:35.708211+00:00",
+      "last_analysed": "2026-12-21T06:48:33.012691+00:00",
       "sha": "ad64ade67e37abdff15fba06fd8f40e74dcd269e",
-      "run_url": "https://github.com/TharmiganK/module-ballerina-http-agents/actions/runs/45138376454"
+      "run_url": "https://github.com/TharmiganK/module-ballerina-http-agents/actions/runs/50744353993"
     },
     "client-resiliency": {
-      "last_analysed": "2026-11-23T08:39:35.708211+00:00",
+      "last_analysed": "2026-12-21T06:48:33.012691+00:00",
       "sha": "ad64ade67e37abdff15fba06fd8f40e74dcd269e",
-      "run_url": "https://github.com/TharmiganK/module-ballerina-http-agents/actions/runs/45138376454"
+      "run_url": "https://github.com/TharmiganK/module-ballerina-http-agents/actions/runs/50744353993"
     },
     "caching-cookies": {
-      "last_analysed": "2026-11-23T08:39:35.708211+00:00",
+      "last_analysed": "2026-12-21T06:48:33.012691+00:00",
       "sha": "ad64ade67e37abdff15fba06fd8f40e74dcd269e",
-      "run_url": "https://github.com/TharmiganK/module-ballerina-http-agents/actions/runs/45138376454"
+      "run_url": "https://github.com/TharmiganK/module-ballerina-http-agents/actions/runs/50744353993"
     },
     "headers-payload": {
       "last_analysed": "2026-11-30T09:30:14.364164+00:00",
@@ -429,6 +429,27 @@
       "dropped": 1,
       "report": "reports/2026-W51-run13.md",
       "run_url": "https://github.com/TharmiganK/module-ballerina-http-agents/actions/runs/49315902474"
+    },
+    {
+      "date": "2026-12-21T06:48:33.012691+00:00",
+      "units": [
+        "client-core",
+        "client-data-binding",
+        "client-resiliency",
+        "caching-cookies"
+      ],
+      "completed": [
+        "client-core",
+        "client-data-binding",
+        "client-resiliency",
+        "caching-cookies"
+      ],
+      "sha": "ad64ade67e37abdff15fba06fd8f40e74dcd269e",
+      "dry_run": false,
+      "filed": 8,
+      "dropped": 0,
+      "report": "reports/2026-W52-run14.md",
+      "run_url": "https://github.com/TharmiganK/module-ballerina-http-agents/actions/runs/50744353993"
     }
   ],
   "handed_off": [
